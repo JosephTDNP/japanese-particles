@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width = device-width, intial-scale = 1.0">
+    <title>Japanese Particle Flashcards</title>
+    <link rel="stylesheet" href="particle-style.css">
+</head>
+<body>
+    <h2>Japanese Particles</h2>
+    <div id="sun">
+        <h1 id="particle"></h1>
+    </div>
+    <div id="selection">
+        <label for="denotation">What does this particle mark?</label>
+        <select id="denotation" name="denotation">
+            <option value="default" selected="selected">---</option>
+            <option value="location">location</option>
+            <option value="subject">subject</option>
+            <option value="object">object</option>
+            <option value="topic">topic</option>
+            <option value="means">means</option>
+            <option value="destination">destination</option>
+            <option value="origin">origin</option>
+            <option value="co-participant">co-participant</option>
+            <option value="possession">possession</option>
+            <option value="time">time</option>
+        </select>
+    </div>
+    <button id="submit" type="button">Submit</button>
+    <h3 id="validation"></h3>
+    <div id="streaks">
+        <div>
+            <h4>Current Streak</h4>
+            <p id="currStreak">0</p>
+        </div>
+        <div>
+            <h4>Best Streak</h4>
+            <p id="bestStreak">0</p>
+        </div>
+    </div>
+    <footer>
+    <h5>For more information concerning Japanese particles and their meanings, please visit the sites below by 80/20 JAPANESE.</h5>
+    <a href="https://8020japanese.com/japanese-sentence-structure/"><h6>Japanese Sentence Structure: The Ultimate Beginner’s Guide</h6></a>
+    <a href="https://8020japanese.com/wa-vs-ga/"><h6>The Difference Between the Particles “wa” and “ga”</h6></a>
+    </footer>
+
+    <script src="particle-script.js"></script>
+</body>
+</html>

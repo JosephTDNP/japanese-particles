@@ -1,0 +1,202 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h3, h4, h5, h6, label, select, button, p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  font-size: 4em;
+  margin: 0.5em auto 1em auto;
+}
+
+#sun {
+  width: 10.5em;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  background-color: red;
+  border-radius: 12em;
+  margin: 0 auto 4em auto;
+}
+
+h1 {
+  font-size: 4em;
+}
+
+#selection {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 0.5em;
+  margin-bottom: 2em;
+}
+
+label {
+  font-size: 1.5em;
+}
+
+select {
+  width: 9em;
+  height: 2em;
+  text-align: center;
+  font-size: 1em;
+}
+
+button {
+  width: 6em;
+  height: 2em;
+  text-align: center;
+  font-size: 1em;
+  margin: 0 auto;
+}
+
+#validation {
+  display: inline-block;
+  margin: none;
+  padding: 0.5em 1em 4em 1em;
+  font-size: 2em;
+}
+
+#streaks {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+}
+
+div p {
+  text-align: center;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  bottom: 0;
+}
+
+h5, h6 {
+  margin: 1em 0;
+}
+
+.correct {
+  animation-name: correct;
+  animation-duration: 1s;
+}
+
+.incorrect {
+  animation-name: incorrect;
+  animation-duration: 1s;
+}
+
+.and {
+  animation-name: and;
+  animation-duration: 1s;
+}
+
+@keyframes correct {
+  10% {
+    transform: scale(0.8, 0.8) translateY(-0.2em);
+
+  }
+
+  20% {
+    transform: scale(1.2 , 1.2) translateY(0.2em);
+
+  }
+
+  30% {
+    transform: scale(1, 1) translateY(0);
+  }
+
+  40% {
+    transform: scale(1.2 , 1.2) translateY(0.2em);
+  }
+
+  50% {
+    transform: scale(1, 1) translateY(0);
+  }
+
+  60% {
+    transform: scale(1.2 , 1.2) translateY(0.2em);
+  }
+
+  90% {
+    transform: scale(1.2 , 1.2) translateY(0.2em);
+  }
+
+  100% {
+    transform: scale(1, 1) translateY(0);
+
+  }
+}
+
+@keyframes incorrect {
+
+  20% {
+    transform: scale(0.8, 0.8) translateY(-0.2em);
+  }
+
+  50% {
+    transform: scale(1, 1);
+  }
+
+  60% {
+    transform: translate(0.5em);
+  }
+
+  70% {
+    transform: translate(-0.5em);
+  }
+
+  80% {
+    transform: translate(0.5em);
+  }
+
+  90% {
+    transform: translate(-0.5em);
+  }
+
+  100% {
+    transform: translate(none);
+
+  }
+}
+
+@keyframes and {
+  33% {
+    transform: translateY(-0.2em);
+
+  }
+
+  66% {
+    transform: translateY(0.2em);
+  }
+
+  100% {
+    transform: translate(none);
+
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  h1 {
+    font-size: 1.75em;
+  }
+  h2 {
+    font-size: 1.25em;
+  }
+  h3, label {
+    font-size: 1em;
+  }
+  #sun {
+    width: 5em;
+    height: 5em;
+  }
+}/*# sourceMappingURL=particle-style.css.map */
