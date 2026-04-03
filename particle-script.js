@@ -1,7 +1,7 @@
 //An array of Japanese particles.
-const particles = ["は", "が", "を", "の", "で", "に", "から", "と"];
+const particles = ["は", "が", "を", "の", "で", "に", "から", "と", "や", "も", "へ", "まで"];
 //A matching array of definitions for each particles (some particles have more than one definition).
-const marker = ["topic", "subject", "object", "possession", ["location", "means"], ["time", "destination"], "origin", "co-participant"];
+const marker = ["topic", "subject", "object", "possession", ["location", "means"], ["time", "destination"], "origin", "absolute list", "loose list", "also/too", "directional", "limit"]; //"absolute list" was originally "co-participant" and was used for "と". Was changed when "や" was added as they have the same meaning, but different use cases.
 //Initialising 2 global variables that get redefined in the first function call (particlePut).
 let randNum, tempArray, cStreak = 0, bStreak = 0;
 let buffer = false;
